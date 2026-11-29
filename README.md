@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 65,667 · **Forks**: 12,174 · **Open issues**: 3,327 · **Contributors**: 641
+- **Stars**: 65,683 · **Forks**: 12,184 · **Open issues**: 3,327 · **Contributors**: 640
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 3208 · **Open PRs**: 71 · **Closed issues**: 3230 · **Open issues**: 97 · **Commits**: 11786
+- **Releases**: 55 · **Merged PRs**: 3208 · **Open PRs**: 72 · **Closed issues**: 3230 · **Open issues**: 97 · **Commits**: 11786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 41 | 4 | 4 | 4 | 61 |
-| last60d | 2026-09-29 | 1 | 164 | 4 | 13 | 9 | 241 |
-| 90d | 2026-08-30 | 2 | 265 | 9 | 19 | 9 | 371 |
-| last180d | 2026-06-01 | 4 | 632 | 23 | 43 | 19 | 677 |
-| 360d | 2025-12-03 | 11 | 750 | 24 | 100 | 22 | 853 |
-| last720d | 2024-12-08 | 16 | 985 | 29 | 255 | 29 | 1163 |
+| 30d | 2026-10-30 | 1 | 40 | 5 | 4 | 4 | 48 |
+| last60d | 2026-09-30 | 1 | 163 | 5 | 13 | 9 | 191 |
+| 90d | 2026-08-31 | 2 | 265 | 10 | 19 | 9 | 352 |
+| last180d | 2026-06-02 | 4 | 631 | 24 | 43 | 19 | 665 |
+| 360d | 2025-12-04 | 11 | 750 | 25 | 100 | 22 | 848 |
+| last720d | 2024-12-09 | 16 | 983 | 30 | 255 | 29 | 1163 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scrapy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:11:33Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:38:49Z._
