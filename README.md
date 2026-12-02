@@ -14,15 +14,15 @@ x install scrapy
 
 ## Code insight
 
-Total: **122,679** lines of code across **633** files in the top 5 languages.
+Total: **122,680** lines of code across **633** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 93,766 | 2,915 | 17,256 | 557 |
+| Python | 93,766 | 2,913 | 17,255 | 557 |
 | ReStructuredText | 26,236 | 0 | 10,847 | 61 |
 | Html | 1,544 | 37 | 1,738 | 13 |
 | Toml | 390 | 111 | 32 | 1 |
-| Ini | 330 | 32 | 28 | 1 |
+| Ini | 331 | 33 | 28 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.20.0` (2026-11-06)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 65,727 · **Forks**: 12,186 · **Open issues**: 3,327 · **Contributors**: 640
+- **Stars**: 65,751 · **Forks**: 12,183 · **Open issues**: 3,328 · **Contributors**: 640
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 3208 · **Open PRs**: 75 · **Closed issues**: 3230 · **Open issues**: 97 · **Commits**: 11786
+- **Releases**: 55 · **Merged PRs**: 3210 · **Open PRs**: 76 · **Closed issues**: 3230 · **Open issues**: 98 · **Commits**: 11788
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 38 | 8 | 4 | 3 | 48 |
-| last60d | 2026-10-02 | 1 | 153 | 8 | 12 | 9 | 191 |
-| 90d | 2026-09-02 | 2 | 263 | 13 | 18 | 9 | 352 |
-| last180d | 2026-06-04 | 4 | 629 | 27 | 43 | 18 | 665 |
-| 360d | 2025-12-06 | 11 | 750 | 28 | 99 | 22 | 848 |
-| last720d | 2024-12-11 | 16 | 981 | 33 | 254 | 29 | 1152 |
+| 30d | 2026-11-02 | 1 | 40 | 9 | 3 | 3 | 50 |
+| last60d | 2026-10-03 | 1 | 147 | 9 | 12 | 10 | 193 |
+| 90d | 2026-09-03 | 2 | 265 | 14 | 17 | 10 | 354 |
+| last180d | 2026-06-05 | 4 | 628 | 28 | 43 | 19 | 667 |
+| 360d | 2025-12-07 | 11 | 752 | 29 | 98 | 23 | 850 |
+| last720d | 2024-12-12 | 16 | 982 | 34 | 254 | 30 | 1154 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scrapy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:09:01Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:34:05Z._
