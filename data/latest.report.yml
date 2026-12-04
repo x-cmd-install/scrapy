@@ -2,25 +2,25 @@ about:
   description: "Scrapy, a fast high-level web crawling & scraping framework for Python."
   license: BSD-3-Clause
   homepage: https://scrapy.org
-  head: 7cfd335
+  head: d890731
   archived: false
   latestVersion: "2.20.0"
   latestRelease: "2.20.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:33:56Z
+  collectedAt: 2026-12-04T03:07:21Z
 timeline:
   created: 2010-02-22
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-11-06
   lastRelease: 2026-11-06
   lastPrerelease: 
 popularity:
-  star: 65751
+  star: 65769
   watcher: 1751
-  fork: 12183
+  fork: 12188
   release: 55
   contributor: 640
-  pullRequest: 5100
+  pullRequest: 5103
   issue: 3328
 language:
   Python: 4027908
@@ -31,63 +31,63 @@ language:
 totalBytes: 4103089
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 1
-    mergedPR: 40
-    openPR: 9
-    closedIssue: 3
+    mergedPR: 32
+    openPR: 8
+    closedIssue: 2
     openIssue: 3
-    commit: 50
+    commit: 51
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 1
-    mergedPR: 147
+    mergedPR: 140
     openPR: 9
     closedIssue: 12
     openIssue: 10
-    commit: 193
+    commit: 194
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 2
     mergedPR: 265
     openPR: 14
-    closedIssue: 17
+    closedIssue: 16
     openIssue: 10
-    commit: 354
+    commit: 355
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 4
-    mergedPR: 628
+    mergedPR: 629
     openPR: 28
     closedIssue: 43
     openIssue: 19
-    commit: 667
+    commit: 668
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 11
-    mergedPR: 752
+    mergedPR: 753
     openPR: 29
     closedIssue: 98
     openIssue: 23
-    commit: 850
+    commit: 851
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 16
-    mergedPR: 982
+    mergedPR: 981
     openPR: 34
-    closedIssue: 254
+    closedIssue: 253
     openIssue: 30
-    commit: 1154
+    commit: 1146
 total:
   release: 55
-  mergedPR: 3210
+  mergedPR: 3211
   openPR: 76
   closedIssue: 3230
   openIssue: 98
-  commit: 11788
+  commit: 11789
 ---
 path: /home/runner/.x-repo/github.com/scrapy/scrapy
-collectedAt: 2026-12-02T23:34:01Z
+collectedAt: 2026-12-04T03:07:26Z
 loc:
   Python:
     code: 93766
