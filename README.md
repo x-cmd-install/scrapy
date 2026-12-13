@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 65,869 · **Forks**: 12,201 · **Open issues**: 3,329 · **Contributors**: 638
+- **Stars**: 65,879 · **Forks**: 12,204 · **Open issues**: 3,329 · **Contributors**: 638
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 20 | 12 | 2 | 4 | 27 |
-| last60d | 2026-10-13 | 1 | 124 | 14 | 10 | 11 | 167 |
-| 90d | 2026-09-13 | 1 | 252 | 18 | 14 | 11 | 333 |
-| last180d | 2026-06-15 | 4 | 602 | 31 | 38 | 19 | 644 |
-| 360d | 2025-12-17 | 11 | 746 | 33 | 89 | 24 | 843 |
-| last720d | 2024-12-22 | 16 | 979 | 38 | 252 | 31 | 1141 |
+| 30d | 2026-11-13 | 0 | 17 | 12 | 1 | 3 | 10 |
+| last60d | 2026-10-14 | 1 | 118 | 14 | 10 | 11 | 89 |
+| 90d | 2026-09-14 | 1 | 250 | 18 | 14 | 11 | 291 |
+| last180d | 2026-06-16 | 4 | 602 | 31 | 38 | 19 | 632 |
+| 360d | 2025-12-18 | 11 | 746 | 33 | 89 | 24 | 842 |
+| last720d | 2024-12-23 | 16 | 979 | 38 | 252 | 31 | 1141 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scrapy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:05:47Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:48:23Z._
