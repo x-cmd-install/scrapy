@@ -14,11 +14,11 @@ x install scrapy
 
 ## Code insight
 
-Total: **122,682** lines of code across **633** files in the top 5 languages.
+Total: **122,680** lines of code across **633** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 93,765 | 2,913 | 17,255 | 557 |
+| Python | 93,763 | 2,913 | 17,255 | 557 |
 | ReStructuredText | 26,239 | 0 | 10,847 | 61 |
 | Html | 1,544 | 37 | 1,738 | 13 |
 | Toml | 390 | 111 | 32 | 1 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.20.0` (2026-11-06)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 65,984 · **Forks**: 12,236 · **Open issues**: 3,329 · **Contributors**: 640
+- **Stars**: 65,998 · **Forks**: 12,240 · **Open issues**: 3,329 · **Contributors**: 641
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 3214 · **Open PRs**: 79 · **Closed issues**: 3231 · **Open issues**: 98 · **Commits**: 11792
+- **Releases**: 55 · **Merged PRs**: 3217 · **Open PRs**: 76 · **Closed issues**: 3231 · **Open issues**: 98 · **Commits**: 11795
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 10 | 10 | 0 | 2 | 10 |
-| last60d | 2026-10-23 | 1 | 63 | 13 | 9 | 9 | 69 |
-| 90d | 2026-09-23 | 1 | 201 | 14 | 14 | 10 | 251 |
-| last180d | 2026-06-25 | 4 | 583 | 30 | 39 | 17 | 614 |
-| 360d | 2025-12-27 | 11 | 746 | 32 | 87 | 23 | 843 |
-| last720d | 2025-01-01 | 16 | 978 | 37 | 249 | 29 | 1140 |
+| 30d | 2026-11-23 | 0 | 12 | 7 | 0 | 2 | 13 |
+| last60d | 2026-10-24 | 1 | 66 | 10 | 9 | 9 | 72 |
+| 90d | 2026-09-24 | 1 | 197 | 10 | 14 | 10 | 254 |
+| last180d | 2026-06-26 | 4 | 573 | 27 | 39 | 17 | 617 |
+| 360d | 2025-12-28 | 11 | 749 | 29 | 87 | 23 | 846 |
+| last720d | 2025-01-02 | 16 | 980 | 34 | 248 | 29 | 1138 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scrapy lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:06:55Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:20:21Z._
